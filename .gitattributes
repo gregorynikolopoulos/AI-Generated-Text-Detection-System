@@ -1,0 +1,4 @@
+# Preserve dataset bytes exactly; some fields contain embedded line endings.
+*.csv -text
+*.ipynb text eol=lf
+*.py text eol=lf
