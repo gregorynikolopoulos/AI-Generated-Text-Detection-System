@@ -1,0 +1,2 @@
+# Lightweight development and automated-test environment.
+-e .[dev]

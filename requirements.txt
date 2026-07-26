@@ -1,0 +1,2 @@
+# Full environment for running both notebooks.
+-e .[notebooks]

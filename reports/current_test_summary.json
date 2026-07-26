@@ -1,0 +1,23 @@
+{
+  "datasets": [
+    {
+      "predicted_ai": 259,
+      "predicted_ai_share": 0.259,
+      "predicted_human": 741,
+      "prediction_file": "reports/predictions/test_set_a.csv",
+      "total": 1000,
+      "wilson_95_lower": 0.23280623499082614,
+      "wilson_95_upper": 0.28703826259921145
+    },
+    {
+      "predicted_ai": 54,
+      "predicted_ai_share": 0.054,
+      "predicted_human": 946,
+      "prediction_file": "reports/predictions/test_set_b.csv",
+      "total": 1000,
+      "wilson_95_lower": 0.04162131372306273,
+      "wilson_95_upper": 0.06979215484605245
+    }
+  ],
+  "method": "AI share with two-sided 95% Wilson score interval"
+}
